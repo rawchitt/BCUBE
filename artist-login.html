@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Login - Cassette</title>
+    <meta name="description" content="Artist login for Cassette - Music streaming on the blockchain">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="artist-login-styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="background-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="login-container">
+        <!-- Back Button -->
+        <a href="index.html" class="back-button">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+            <span>Back</span>
+        </a>
+
+        <!-- Login Card -->
+        <div class="login-card">
+            <!-- Logo Section -->
+            <div class="logo-section">
+                <svg width="60" height="36" viewBox="0 0 331 196" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <g filter="url(#filter0_d_28_57)">
+                        <rect width="327" height="188" rx="12" fill="#361D58" />
+                    </g>
+                    <circle cx="19" cy="10" r="5" fill="#9C9595" />
+                    <circle cx="312" cy="10" r="5" fill="#9C9595" />
+                    <circle cx="19" cy="175" r="5" fill="#9C9595" />
+                    <circle cx="312" cy="175" r="5" fill="#9C9595" />
+                    <rect x="21" y="24" width="286" height="115" rx="12" fill="#A78BFA" />
+                    <rect x="32" y="31" width="266" height="47" rx="12" fill="#F0E1D1" />
+                    <line x1="79" y1="41.5" x2="280" y2="41.5" stroke="#361D58" stroke-width="3" />
+                    <line x1="79" y1="64.5" x2="280" y2="64.5" stroke="#361D58" stroke-width="3" />
+                    <rect x="40" y="36" width="30" height="30" rx="12" fill="#A78BFA" />
+                    <path
+                        d="M54.9141 44.041L50.207 57H48.2832L53.7031 42.7812H54.9434L54.9141 44.041ZM58.8594 57L54.1426 44.041L54.1133 42.7812H55.3535L60.793 57H58.8594ZM58.6152 51.7363V53.2793H50.627V51.7363H58.6152Z"
+                        fill="white" />
+                    <rect x="70" y="82" width="206" height="42" fill="#646060" />
+                    <line x1="61.2151" y1="187.38" x2="91.5777" y2="148.921" stroke="black" stroke-width="2" />
+                    <path d="M90.3705 149.02L168.157 148.06L245.944 149.05" stroke="black" stroke-width="2" />
+                    <line x1="245.785" y1="148.38" x2="276.724" y2="187.57" stroke="black" stroke-width="2" />
+                    <circle cx="244.5" cy="102.5" r="17" fill="black" stroke="#C3B1B1" />
+                    <circle cx="94.5" cy="102.5" r="17" fill="black" stroke="#C3B1B1" />
+                    <rect x="120" y="88" width="97" height="30" fill="#FF0080" />
+                    <line x1="120" y1="102.75" x2="217" y2="102.75" stroke="white" stroke-width="0.5" />
+                    <circle cx="96" cy="175" r="5" fill="black" />
+                    <circle cx="243" cy="175" r="5" fill="black" />
+                    <defs>
+                        <filter id="filter0_d_28_57" x="0" y="0" width="331" height="196" filterUnits="userSpaceOnUse"
+                            color-interpolation-filters="sRGB">
+                            <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                            <feColorMatrix in="SourceAlpha" type="matrix"
+                                values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                            <feOffset dx="4" dy="8" />
+                            <feComposite in2="hardAlpha" operator="out" />
+                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0" />
+                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_28_57" />
+                            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_28_57" result="shape" />
+                        </filter>
+                    </defs>
+                </svg>
+                <h1 class="logo-text">Cassette</h1>
+            </div>
+
+            <!-- Sign In Title -->
+            <div class="signin-header">
+                <h2 class="signin-title">Artist Login</h2>
+                <p class="signin-subtitle">Sign in to access your dashboard</p>
+            </div>
+
+            <!-- Login Form -->
+            <form class="login-form" id="artistLoginForm">
+                <div class="input-group">
+                    <input type="text" id="loginId" class="input-field" placeholder=" " required
+                        autocomplete="username">
+                    <label for="loginId" class="input-label">Login ID</label>
+                    <div class="input-border"></div>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="password" class="input-field" placeholder=" " required
+                        autocomplete="current-password">
+                    <label for="password" class="input-label">Password</label>
+                    <div class="input-border"></div>
+                    <button type="button" class="toggle-password" id="togglePassword">
+                        <svg class="eye-icon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox" id="rememberMe">
+                        <span class="checkmark"></span>
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>Sign In</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <div class="error-message hidden" id="errorMessage">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                        <path d="M12 8v4M12 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                    <span id="errorText">Invalid login credentials</span>
+                </div>
+            </form>
+
+            <!-- Divider -->
+            <div class="divider">
+                <span>or</span>
+            </div>
+
+            <!-- Alternative Options -->
+            <div class="alt-options">
+                <a href="#" class="alt-link">
+                    <span>Don't have an account?</span>
+                    <strong>Sign up</strong>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script src="artist-login-script.js"></script>
+</body>
+
+</html>

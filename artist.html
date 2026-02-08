@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cassette - Artist Dashboard</title>
+
+    <script src="https://cdn.ethers.io/lib/ethers-5.7.2.umd.min.js" type="application/javascript"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="artist-styles.css">
+</head>
+
+<body>
+    <div class="background-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+                    <span class="logo-text">Cassette</span>
+                </div>
+
+                <div class="wallet-section">
+                    <div id="walletInfo" class="wallet-info hidden">
+                        <div class="balance-display">
+                            <span id="userBalance" class="balance-amount">0.0000</span>
+                            <span class="balance-currency">ETH</span>
+                        </div>
+                        <div class="wallet-address" id="walletAddress">0x0000...0000</div>
+                    </div>
+                    <button id="connectWalletBtn" class="btn-primary">
+                        <span id="connectWalletText">Connect Wallet</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="hero-section">
+                <h1 class="hero-title">
+                    Artist
+                    <span class="gradient-text">Dashboard</span>
+                </h1>
+            </section>
+
+            <section class="artist-actions">
+                <div class="action-card">
+                    <h3 class="action-title">1. Prepare Song Details</h3>
+                    <input type="text" id="ipfsHash" class="ipfs-input" placeholder="IPFS Hash (CID)">
+                    <input type="text" id="songTitle" class="ipfs-input" placeholder="Song Title">
+                    <input type="text" id="artistName" class="ipfs-input" placeholder="Artist Name">
+                    <input type="text" id="songPrice" class="ipfs-input" placeholder="Price in ETH">
+                    <button id="uploadSongBtn" class="action-btn upload-btn" disabled>Confirm Details</button>
+                </div>
+
+                <div class="action-card">
+                    <h3 class="action-title">2. Mint Song NFT</h3>
+                    <div class="mint-info">
+                        <div class="info-row">
+                            <span class="info-label">Song:</span>
+                            <span id="mintSongName" class="info-value">-</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Price:</span>
+                            <span id="mintPrice" class="info-value">-</span>
+                        </div>
+                    </div>
+                    <button id="mintSongBtn" class="action-btn mint-btn" disabled>Mint NFT</button>
+                </div>
+            </section>
+
+            <section class="uploaded-songs-section">
+                <h2 class="section-title">Your Collection</h2>
+                <div id="uploadedSongsGrid" class="uploaded-songs-grid"></div>
+            </section>
+        </div>
+    </main>
+
+    <div id="successModal" class="modal hidden">
+        <div class="modal-content">
+            <h3 class="modal-title" id="successTitle">Success!</h3>
+            <p class="modal-message" id
